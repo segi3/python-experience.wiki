@@ -54,6 +54,11 @@ Comments in programming is a human-readable explanation or annotation in the sou
 
 Python has commenting capability for the purpose of in-code documentation.
 
+Here are ways you can utilize comments:
+- Comments can be used to explain code
+- Comments can be used to make code more readable
+- Comments can be used to prevent execution when testing code
+
 Comments starts with a `#` symbol, and python will render the rest of the line as comment
 
 ```python
@@ -61,3 +66,15 @@ Comments starts with a `#` symbol, and python will render the rest of the line a
 print("Hello, World!")
 ```
 
+Comments can be placed at the end of line
+
+```python
+print("Hello, World!") # This is a comment also!
+```
+
+Comment doesn't have to be text that explains the code, it can be also used to prevent python from executing the code
+
+```python
+#print("Hello, World!")
+print("Cheers, Mate!")
+```
